@@ -1,0 +1,32 @@
+UDP chaos proxy :6001 -> 127.0.0.1:5001  loss=30% dup=20% reorder=20%
+proxy: {'forwarded': 0, 'lost': 0, 'duplicated': 0, 'reordered': 0}
+proxy: {'forwarded': 0, 'lost': 0, 'duplicated': 0, 'reordered': 0}
+proxy: {'forwarded': 31, 'lost': 16, 'duplicated': 7, 'reordered': 2}
+proxy: {'forwarded': 105, 'lost': 43, 'duplicated': 28, 'reordered': 17}
+proxy: {'forwarded': 135, 'lost': 64, 'duplicated': 32, 'reordered': 26}
+proxy: {'forwarded': 229, 'lost': 96, 'duplicated': 57, 'reordered': 43}
+proxy: {'forwarded': 261, 'lost': 111, 'duplicated': 63, 'reordered': 47}
+proxy: {'forwarded': 340, 'lost': 165, 'duplicated': 85, 'reordered': 58}
+proxy: {'forwarded': 370, 'lost': 180, 'duplicated': 92, 'reordered': 62}
+proxy: {'forwarded': 453, 'lost': 214, 'duplicated': 108, 'reordered': 80}
+proxy: {'forwarded': 492, 'lost': 231, 'duplicated': 113, 'reordered': 88}
+proxy: {'forwarded': 584, 'lost': 263, 'duplicated': 134, 'reordered': 108}
+proxy: {'forwarded': 625, 'lost': 276, 'duplicated': 141, 'reordered': 115}
+proxy: {'forwarded': 697, 'lost': 312, 'duplicated': 153, 'reordered': 132}
+proxy: {'forwarded': 750, 'lost': 331, 'duplicated': 166, 'reordered': 140}
+proxy: {'forwarded': 834, 'lost': 355, 'duplicated': 184, 'reordered': 154}
+proxy: {'forwarded': 883, 'lost': 378, 'duplicated': 191, 'reordered': 164}
+proxy: {'forwarded': 945, 'lost': 406, 'duplicated': 198, 'reordered': 178}
+proxy: {'forwarded': 1017, 'lost': 424, 'duplicated': 211, 'reordered': 191}
+proxy: {'forwarded': 1079, 'lost': 452, 'duplicated': 229, 'reordered': 202}
+proxy: {'forwarded': 1141, 'lost': 480, 'duplicated': 243, 'reordered': 209}
+proxy: {'forwarded': 1191, 'lost': 502, 'duplicated': 253, 'reordered': 217}
+Traceback (most recent call last):
+  File "tests/udp_chaos_proxy.py", line 101, in <module>
+    main()
+  File "tests/udp_chaos_proxy.py", line 95, in main
+    ChaosProxy(args.listen, (host, int(port)), args.loss, args.dup, args.reorder, args.delay).run()
+  File "tests/udp_chaos_proxy.py", line 65, in run
+    data, client = self.front.recvfrom(4096)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host

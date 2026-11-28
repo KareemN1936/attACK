@@ -1,0 +1,38 @@
+test_simultaneous_answers_counted_once (tests.test_server.ConcurrencyTests.test_simultaneous_answers_counted_once) ... ok
+test_simultaneous_creates_get_unique_pins (tests.test_server.ConcurrencyTests.test_simultaneous_creates_get_unique_pins) ... ok
+test_simultaneous_same_username (tests.test_server.ConcurrencyTests.test_simultaneous_same_username) ... ok
+test_start_races_join (tests.test_server.ConcurrencyTests.test_start_races_join)
+Table 2.10e: every racing join is either in the quiz or refused. ... ok
+test_create_join_and_player_list (tests.test_server.LobbyTests.test_create_join_and_player_list) ... ok
+test_host_leave_in_lobby_closes_room (tests.test_server.LobbyTests.test_host_leave_in_lobby_closes_room) ... ok
+test_join_after_start (tests.test_server.LobbyTests.test_join_after_start) ... ok
+test_join_checks_in_order (tests.test_server.LobbyTests.test_join_checks_in_order) ... ok
+test_join_field_types (tests.test_server.LobbyTests.test_join_field_types) ... ok
+test_player_leave_in_lobby_frees_name (tests.test_server.LobbyTests.test_player_leave_in_lobby_frees_name) ... ok
+test_room_full (tests.test_server.LobbyTests.test_room_full) ... ok
+test_start_rules (tests.test_server.LobbyTests.test_start_rules) ... ok
+test_already_in_room (tests.test_server.MalformedTests.test_already_in_room) ... ok
+test_frame_too_large_closes_connection (tests.test_server.MalformedTests.test_frame_too_large_closes_connection) ... ok
+test_malformed_bodies_keep_connection (tests.test_server.MalformedTests.test_malformed_bodies_keep_connection) ... ok
+test_partial_and_coalesced_frames (tests.test_server.MalformedTests.test_partial_and_coalesced_frames) ... ok
+test_partial_frame_then_eof (tests.test_server.MalformedTests.test_partial_frame_then_eof) ... ok
+test_room_messages_when_not_joined (tests.test_server.MalformedTests.test_room_messages_when_not_joined) ... ok
+test_answer_checks_in_order (tests.test_server.QuizTests.test_answer_checks_in_order) ... ok
+test_full_quiz (tests.test_server.QuizTests.test_full_quiz)
+Message order of Section 2.7, ticks, scores, results and the end. ... ok
+test_leave_during_quiz (tests.test_server.QuizTests.test_leave_during_quiz) ... ok
+test_tick_counts (tests.test_server.QuizTests.test_tick_counts) ... ok
+test_resume_during_open_question (tests.test_server.ResumeTests.test_resume_during_open_question) ... ok
+test_resume_in_review_and_host_resume (tests.test_server.ResumeTests.test_resume_in_review_and_host_resume) ... ok
+test_resume_new_connection_wins (tests.test_server.ResumeTests.test_resume_new_connection_wins) ... ok
+test_resume_refused (tests.test_server.ResumeTests.test_resume_refused) ... ok
+test_ctrl_c_closes_rooms (tests.test_server.ShutdownTest.test_ctrl_c_closes_rooms) ... ok
+test_heartbeat_timeout (tests.test_server.TimeoutTests.test_heartbeat_timeout) ... ok
+test_host_return_limit (tests.test_server.TimeoutTests.test_host_return_limit) ... ok
+test_heartbeat_from_wrong_ip_ignored (tests.test_server.UdpTests.test_heartbeat_from_wrong_ip_ignored) ... ok
+test_invalid_datagrams_ignored (tests.test_server.UdpTests.test_invalid_datagrams_ignored) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 125.710s
+
+OK

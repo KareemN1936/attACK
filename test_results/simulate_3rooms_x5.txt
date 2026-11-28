@@ -1,0 +1,64 @@
+[  0.03 s] room 1 created by host1: PIN 119188
+[  0.12 s] room 1: 5 players joined (maya, omar, lea, karim, nour)
+[  0.16 s] room 2 created by host2: PIN 487890
+[  0.30 s] room 2: 5 players joined (maya, omar, lea, karim, nour)
+[  0.33 s] room 3 created by host3: PIN 837543
+[  0.44 s] room 3: 5 players joined (maya, omar, lea, karim, nour)
+[  0.95 s] room 1 (PIN 119188): quiz started, 10 questions
+[  0.95 s] room 2 (PIN 487890): quiz started, 10 questions
+[  0.97 s] room 3 (PIN 837543): quiz started, 10 questions
+[  6.47 s] room 837543: after Q1 leader is maya with 1133
+[  6.47 s] room 119188: after Q1 leader is karim with 1225
+[  6.48 s] room 487890: after Q1 leader is maya with 1334
+[ 17.00 s] room 487890: after Q2 leader is maya with 1334
+[ 17.02 s] room 837543: after Q2 leader is karim with 1341
+[ 17.02 s] room 119188: after Q2 leader is karim with 1225
+[ 27.55 s] room 119188: after Q3 leader is karim with 2459
+[ 27.55 s] room 487890: after Q3 leader is lea with 2455
+[ 27.55 s] room 837543: after Q3 leader is maya with 2530
+[ 38.06 s] room 487890: after Q4 leader is lea with 3697
+[ 38.06 s] room 837543: after Q4 leader is maya with 2530
+[ 38.08 s] room 119188: after Q4 leader is karim with 3586
+[ 48.59 s] room 119188: after Q5 leader is karim with 3586
+[ 48.59 s] room 487890: after Q5 leader is lea with 3697
+[ 48.59 s] room 837543: after Q5 leader is maya with 2530
+[ 59.12 s] room 837543: after Q6 leader is lea with 2797
+[ 59.12 s] room 119188: after Q6 leader is karim with 4866
+[ 59.12 s] room 487890: after Q6 leader is lea with 3697
+[ 69.64 s] room 487890: after Q7 leader is lea with 3697
+[ 69.64 s] room 837543: after Q7 leader is lea with 2797
+[ 69.66 s] room 119188: after Q7 leader is karim with 6213
+[ 80.17 s] room 119188: after Q8 leader is karim with 6213
+[ 80.17 s] room 487890: after Q8 leader is lea with 3697
+[ 80.17 s] room 837543: after Q8 leader is omar with 2909
+[ 90.66 s] room 487890: after Q9 leader is lea with 3697
+[ 90.69 s] room 837543: after Q9 leader is lea with 4208
+[ 90.69 s] room 119188: after Q9 leader is karim with 6213
+[101.20 s] room 119188: QUIZ_END
+[101.20 s] room 487890: QUIZ_END
+[101.20 s] room 837543: QUIZ_END
+
+Room 1  PIN 119188  final ranking
+    1. karim      6213  connected
+    2. maya       4048  connected
+    3. lea        2405  connected
+    4. nour       2333  connected
+    5. omar          0  connected
+
+Room 2  PIN 487890  final ranking
+    1. lea        3697  connected
+    2. karim      3512  connected
+    3. omar       2808  connected
+    4. maya       2642  connected
+    5. nour       1441  connected
+
+Room 3  PIN 837543  final ranking
+    1. lea        4208  connected
+    2. omar       2909  connected
+    3. nour       2564  connected
+    4. maya       2530  connected
+    5. karim      1341  connected
+
+TIMER_TICK datagrams at the clients: {'accepted': 900, 'duplicate_or_old': 0, 'wrong_question': 0, 'wrong_room': 0, 'malformed': 0}
+3 rooms x 5 players, 10 questions each, finished in 101.2 s
+ALL CHECKS PASSED

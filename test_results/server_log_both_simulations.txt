@@ -1,0 +1,602 @@
+==============================================================
+ attACK server - Live Quiz Arena
+ Quiz: Simple Arithmetic (10 questions)
+ TCP port 5000, UDP port 5001
+ Clients on other devices connect to: 172.16.5.91, 172.24.112.1
+ Press Ctrl+C to stop.
+==============================================================
+19:10:01.888 [rd-1] conn#1(127.0.0.1:59726) connected
+19:10:01.914 [rd-1] room 119188 created by conn#1(127.0.0.1:59726) (10 questions)
+19:10:01.914 [udp] room 119188: host UDP address 127.0.0.1:56767
+19:10:01.920 [rd-2] conn#2(127.0.0.1:59727) connected
+19:10:01.941 [rd-2] room 119188: maya joined from conn#2(127.0.0.1:59727) (players: 1)
+19:10:01.941 [udp] room 119188: maya UDP address 127.0.0.1:56768
+19:10:01.950 [rd-3] conn#3(127.0.0.1:59728) connected
+19:10:01.973 [rd-3] room 119188: omar joined from conn#3(127.0.0.1:59728) (players: 2)
+19:10:01.973 [udp] room 119188: omar UDP address 127.0.0.1:56769
+19:10:01.983 [rd-4] conn#4(127.0.0.1:59729) connected
+19:10:01.989 [rd-4] room 119188: lea joined from conn#4(127.0.0.1:59729) (players: 3)
+19:10:01.989 [udp] room 119188: lea UDP address 127.0.0.1:56770
+19:10:01.989 [rd-5] conn#5(127.0.0.1:59730) connected
+19:10:01.989 [rd-5] room 119188: karim joined from conn#5(127.0.0.1:59730) (players: 4)
+19:10:01.989 [udp] room 119188: karim UDP address 127.0.0.1:56771
+19:10:02.005 [rd-6] conn#6(127.0.0.1:59731) connected
+19:10:02.005 [rd-6] room 119188: nour joined from conn#6(127.0.0.1:59731) (players: 5)
+19:10:02.012 [udp] room 119188: nour UDP address 127.0.0.1:56772
+19:10:02.014 [rd-7] conn#7(127.0.0.1:59732) connected
+19:10:02.042 [rd-7] room 487890 created by conn#7(127.0.0.1:59732) (10 questions)
+19:10:02.042 [udp] room 487890: host UDP address 127.0.0.1:56773
+19:10:02.046 [rd-8] conn#8(127.0.0.1:59733) connected
+19:10:02.073 [rd-8] room 487890: maya joined from conn#8(127.0.0.1:59733) (players: 1)
+19:10:02.075 [udp] room 487890: maya UDP address 127.0.0.1:56774
+19:10:02.079 [rd-9] conn#9(127.0.0.1:59734) connected
+19:10:02.105 [rd-9] room 487890: omar joined from conn#9(127.0.0.1:59734) (players: 2)
+19:10:02.105 [udp] room 487890: omar UDP address 127.0.0.1:56775
+19:10:02.111 [rd-10] conn#10(127.0.0.1:59735) connected
+19:10:02.121 [rd-10] room 487890: lea joined from conn#10(127.0.0.1:59735) (players: 3)
+19:10:02.121 [udp] room 487890: lea UDP address 127.0.0.1:56776
+19:10:02.121 [rd-11] conn#11(127.0.0.1:59736) connected
+19:10:02.134 [rd-11] room 487890: karim joined from conn#11(127.0.0.1:59736) (players: 4)
+19:10:02.134 [udp] room 487890: karim UDP address 127.0.0.1:56777
+19:10:02.143 [rd-12] conn#12(127.0.0.1:59737) connected
+19:10:02.167 [rd-12] room 487890: nour joined from conn#12(127.0.0.1:59737) (players: 5)
+19:10:02.173 [udp] room 487890: nour UDP address 127.0.0.1:56778
+19:10:02.175 [rd-13] conn#13(127.0.0.1:59738) connected
+19:10:02.203 [rd-13] room 837543 created by conn#13(127.0.0.1:59738) (10 questions)
+19:10:02.203 [udp] room 837543: host UDP address 127.0.0.1:56779
+19:10:02.208 [rd-14] conn#14(127.0.0.1:59739) connected
+19:10:02.233 [rd-14] room 837543: maya joined from conn#14(127.0.0.1:59739) (players: 1)
+19:10:02.233 [udp] room 837543: maya UDP address 127.0.0.1:56780
+19:10:02.233 [rd-15] conn#15(127.0.0.1:59740) connected
+19:10:02.249 [rd-15] room 837543: omar joined from conn#15(127.0.0.1:59740) (players: 2)
+19:10:02.249 [udp] room 837543: omar UDP address 127.0.0.1:56781
+19:10:02.257 [rd-16] conn#16(127.0.0.1:59741) connected
+19:10:02.285 [rd-16] room 837543: lea joined from conn#16(127.0.0.1:59741) (players: 3)
+19:10:02.286 [udp] room 837543: lea UDP address 127.0.0.1:56782
+19:10:02.291 [rd-17] conn#17(127.0.0.1:59742) connected
+19:10:02.300 [rd-17] room 837543: karim joined from conn#17(127.0.0.1:59742) (players: 4)
+19:10:02.303 [udp] room 837543: karim UDP address 127.0.0.1:56783
+19:10:02.303 [rd-18] conn#18(127.0.0.1:59743) connected
+19:10:02.303 [rd-18] room 837543: nour joined from conn#18(127.0.0.1:59743) (players: 5)
+19:10:02.311 [udp] room 837543: nour UDP address 127.0.0.1:56784
+19:10:02.829 [rd-1] room 119188: quiz started (players: 5)
+19:10:02.830 [rd-1] room 119188: question 1/10 open (5 s)
+19:10:02.832 [rd-7] room 487890: quiz started (players: 5)
+19:10:02.836 [rd-7] room 487890: question 1/10 open (5 s)
+19:10:02.838 [rd-13] room 837543: quiz started (players: 5)
+19:10:02.840 [rd-13] room 837543: question 1/10 open (5 s)
+19:10:03.074 [rd-15] room 837543: Q1 omar answered 3 after 0.24 s
+19:10:03.758 [rd-2] room 119188: Q1 maya answered 0 after 0.92 s
+19:10:04.329 [rd-11] room 487890: Q1 karim answered 3 after 1.50 s
+19:10:04.497 [rd-8] room 487890: Q1 maya answered 1 after 1.66 s
+19:10:04.614 [rd-16] room 837543: Q1 lea answered 3 after 1.78 s
+19:10:04.986 [rd-17] room 837543: Q1 karim answered 2 after 2.16 s
+19:10:05.479 [rd-12] room 487890: Q1 nour answered 0 after 2.64 s
+19:10:05.583 [rd-5] room 119188: Q1 karim answered 1 after 2.75 s
+19:10:05.949 [rd-10] room 487890: Q1 lea answered 1 after 3.11 s
+19:10:06.318 [rd-3] room 119188: Q1 omar answered 2 after 3.49 s
+19:10:06.424 [rd-18] room 837543: Q1 nour answered 0 after 3.59 s
+19:10:06.511 [rd-14] room 837543: Q1 maya answered 1 after 3.67 s
+19:10:06.547 [rd-6] room 119188: Q1 nour answered 0 after 3.72 s
+19:10:08.352 [room-119188] room 119188: question 1 closed, 4/5 answered
+19:10:08.352 [room-837543] room 837543: question 1 closed, 5/5 answered
+19:10:08.354 [room-487890] room 487890: question 1 closed, 4/5 answered
+19:10:13.367 [room-487890] room 487890: question 2/10 open (5 s)
+19:10:13.367 [room-837543] room 837543: question 2/10 open (5 s)
+19:10:13.367 [room-119188] room 119188: question 2/10 open (5 s)
+19:10:13.736 [rd-12] room 487890: Q2 nour answered 1 after 0.38 s
+19:10:14.195 [rd-5] room 119188: Q2 karim answered 3 after 0.83 s
+19:10:14.238 [rd-18] room 837543: Q2 nour answered 3 after 0.88 s
+19:10:14.477 [rd-6] room 119188: Q2 nour answered 1 after 1.11 s
+19:10:14.854 [rd-14] room 837543: Q2 maya answered 3 after 1.49 s
+19:10:14.952 [rd-17] room 837543: Q2 karim answered 2 after 1.59 s
+19:10:15.845 [rd-11] room 487890: Q2 karim answered 2 after 2.49 s
+19:10:15.919 [rd-9] room 487890: Q2 omar answered 3 after 2.55 s
+19:10:16.144 [rd-8] room 487890: Q2 maya answered 0 after 2.78 s
+19:10:16.356 [rd-10] room 487890: Q2 lea answered 3 after 2.99 s
+19:10:16.642 [rd-2] room 119188: Q2 maya answered 1 after 3.28 s
+19:10:17.229 [rd-3] room 119188: Q2 omar answered 1 after 3.86 s
+19:10:17.300 [rd-4] room 119188: Q2 lea answered 0 after 3.94 s
+19:10:17.516 [rd-16] room 837543: Q2 lea answered 1 after 4.16 s
+19:10:18.883 [room-119188] room 119188: question 2 closed, 5/5 answered
+19:10:18.884 [room-837543] room 837543: question 2 closed, 4/5 answered
+19:10:18.886 [room-487890] room 487890: question 2 closed, 5/5 answered
+19:10:23.899 [room-837543] room 837543: question 3/10 open (5 s)
+19:10:23.899 [room-487890] room 487890: question 3/10 open (5 s)
+19:10:23.902 [room-119188] room 119188: question 3/10 open (5 s)
+19:10:24.155 [rd-4] room 119188: Q3 lea answered 3 after 0.27 s
+19:10:24.198 [rd-9] room 487890: Q3 omar answered 2 after 0.30 s
+19:10:24.413 [rd-2] room 119188: Q3 maya answered 2 after 0.52 s
+19:10:24.571 [rd-16] room 837543: Q3 lea answered 0 after 0.67 s
+19:10:24.927 [rd-14] room 837543: Q3 maya answered 0 after 1.03 s
+19:10:25.094 [rd-3] room 119188: Q3 omar answered 1 after 1.20 s
+19:10:25.117 [rd-12] room 487890: Q3 nour answered 1 after 1.22 s
+19:10:25.446 [rd-17] room 837543: Q3 karim answered 2 after 1.55 s
+19:10:26.239 [rd-10] room 487890: Q3 lea answered 0 after 2.34 s
+19:10:26.553 [rd-5] room 119188: Q3 karim answered 0 after 2.66 s
+19:10:26.783 [rd-18] room 837543: Q3 nour answered 3 after 2.89 s
+19:10:27.383 [rd-6] room 119188: Q3 nour answered 0 after 3.48 s
+19:10:27.498 [rd-8] room 487890: Q3 maya answered 2 after 3.61 s
+19:10:27.981 [rd-15] room 837543: Q3 omar answered 2 after 4.08 s
+19:10:29.411 [room-487890] room 487890: question 3 closed, 4/5 answered
+19:10:29.411 [room-837543] room 837543: question 3 closed, 5/5 answered
+19:10:29.411 [room-119188] room 119188: question 3 closed, 5/5 answered
+19:10:34.425 [room-487890] room 487890: question 4/10 open (5 s)
+19:10:34.425 [room-837543] room 837543: question 4/10 open (5 s)
+19:10:34.425 [room-119188] room 119188: question 4/10 open (5 s)
+19:10:34.883 [rd-14] room 837543: Q4 maya answered 2 after 0.45 s
+19:10:35.229 [rd-9] room 487890: Q4 omar answered 3 after 0.80 s
+19:10:35.773 [rd-12] room 487890: Q4 nour answered 3 after 1.34 s
+19:10:36.021 [rd-11] room 487890: Q4 karim answered 3 after 1.59 s
+19:10:36.353 [rd-8] room 487890: Q4 maya answered 1 after 1.92 s
+19:10:36.359 [rd-3] room 119188: Q4 omar answered 3 after 1.94 s
+19:10:36.875 [rd-16] room 837543: Q4 lea answered 3 after 2.45 s
+19:10:36.998 [rd-10] room 487890: Q4 lea answered 1 after 2.58 s
+19:10:37.285 [rd-17] room 837543: Q4 karim answered 3 after 2.86 s
+19:10:38.019 [rd-6] room 119188: Q4 nour answered 3 after 3.59 s
+19:10:38.164 [rd-5] room 119188: Q4 karim answered 1 after 3.73 s
+19:10:38.442 [rd-18] room 837543: Q4 nour answered 2 after 4.02 s
+19:10:38.602 [rd-4] room 119188: Q4 lea answered 0 after 4.17 s
+19:10:39.937 [room-837543] room 837543: question 4 closed, 4/5 answered
+19:10:39.937 [room-119188] room 119188: question 4 closed, 4/5 answered
+19:10:39.940 [room-487890] room 487890: question 4 closed, 5/5 answered
+19:10:44.954 [room-487890] room 487890: question 5/10 open (5 s)
+19:10:44.954 [room-837543] room 837543: question 5/10 open (5 s)
+19:10:44.956 [room-119188] room 119188: question 5/10 open (5 s)
+19:10:45.219 [rd-14] room 837543: Q5 maya answered 3 after 0.27 s
+19:10:45.443 [rd-5] room 119188: Q5 karim answered 0 after 0.49 s
+19:10:45.446 [rd-15] room 837543: Q5 omar answered 2 after 0.49 s
+19:10:45.558 [rd-12] room 487890: Q5 nour answered 2 after 0.59 s
+19:10:45.570 [rd-6] room 119188: Q5 nour answered 1 after 0.61 s
+19:10:45.999 [rd-9] room 487890: Q5 omar answered 2 after 1.05 s
+19:10:47.278 [rd-4] room 119188: Q5 lea answered 1 after 2.33 s
+19:10:47.846 [rd-18] room 837543: Q5 nour answered 2 after 2.89 s
+19:10:48.146 [rd-10] room 487890: Q5 lea answered 0 after 3.19 s
+19:10:48.376 [rd-11] room 487890: Q5 karim answered 1 after 3.42 s
+19:10:48.639 [rd-16] room 837543: Q5 lea answered 0 after 3.69 s
+19:10:48.645 [rd-8] room 487890: Q5 maya answered 0 after 3.69 s
+19:10:50.469 [room-837543] room 837543: question 5 closed, 4/5 answered
+19:10:50.469 [room-119188] room 119188: question 5 closed, 3/5 answered
+19:10:50.471 [room-487890] room 487890: question 5 closed, 5/5 answered
+19:10:55.476 [room-487890] room 487890: question 6/10 open (5 s)
+19:10:55.476 [room-837543] room 837543: question 6/10 open (5 s)
+19:10:55.476 [room-119188] room 119188: question 6/10 open (5 s)
+19:10:55.832 [rd-15] room 837543: Q6 omar answered 2 after 0.36 s
+19:10:56.273 [rd-9] room 487890: Q6 omar answered 0 after 0.80 s
+19:10:56.489 [rd-18] room 837543: Q6 nour answered 0 after 1.01 s
+19:10:56.840 [rd-16] room 837543: Q6 lea answered 1 after 1.36 s
+19:10:56.923 [rd-17] room 837543: Q6 karim answered 3 after 1.45 s
+19:10:56.974 [rd-8] room 487890: Q6 maya answered 0 after 1.50 s
+19:10:57.087 [rd-14] room 837543: Q6 maya answered 2 after 1.61 s
+19:10:57.592 [rd-11] room 487890: Q6 karim answered 3 after 2.12 s
+19:10:57.674 [rd-5] room 119188: Q6 karim answered 1 after 2.20 s
+19:10:58.081 [rd-10] room 487890: Q6 lea answered 0 after 2.61 s
+19:10:58.255 [rd-4] room 119188: Q6 lea answered 0 after 2.78 s
+19:10:58.347 [rd-6] room 119188: Q6 nour answered 0 after 2.88 s
+19:10:58.546 [rd-2] room 119188: Q6 maya answered 1 after 3.08 s
+19:10:59.507 [rd-3] room 119188: Q6 omar answered 0 after 4.03 s
+19:11:00.991 [room-487890] room 487890: question 6 closed, 4/5 answered
+19:11:00.991 [room-119188] room 119188: question 6 closed, 5/5 answered
+19:11:00.991 [room-837543] room 837543: question 6 closed, 5/5 answered
+19:11:06.010 [room-487890] room 487890: question 7/10 open (5 s)
+19:11:06.010 [room-837543] room 837543: question 7/10 open (5 s)
+19:11:06.016 [room-119188] room 119188: question 7/10 open (5 s)
+19:11:06.575 [rd-2] room 119188: Q7 maya answered 0 after 0.55 s
+19:11:07.412 [rd-18] room 837543: Q7 nour answered 2 after 1.41 s
+19:11:07.548 [rd-5] room 119188: Q7 karim answered 0 after 1.53 s
+19:11:08.136 [rd-6] room 119188: Q7 nour answered 3 after 2.11 s
+19:11:08.434 [rd-11] room 487890: Q7 karim answered 1 after 2.44 s
+19:11:08.969 [rd-12] room 487890: Q7 nour answered 3 after 2.97 s
+19:11:09.041 [rd-3] room 119188: Q7 omar answered 3 after 3.02 s
+19:11:09.352 [rd-15] room 837543: Q7 omar answered 2 after 3.34 s
+19:11:09.445 [rd-10] room 487890: Q7 lea answered 1 after 3.44 s
+19:11:09.495 [rd-16] room 837543: Q7 lea answered 1 after 3.48 s
+19:11:09.595 [rd-9] room 487890: Q7 omar answered 2 after 3.59 s
+19:11:11.512 [room-487890] room 487890: question 7 closed, 4/5 answered
+19:11:11.514 [room-837543] room 837543: question 7 closed, 3/5 answered
+19:11:11.528 [room-119188] room 119188: question 7 closed, 4/5 answered
+19:11:16.522 [room-487890] room 487890: question 8/10 open (5 s)
+19:11:16.522 [room-837543] room 837543: question 8/10 open (5 s)
+19:11:16.538 [room-119188] room 119188: question 8/10 open (5 s)
+19:11:16.936 [rd-15] room 837543: Q8 omar answered 1 after 0.42 s
+19:11:17.397 [rd-9] room 487890: Q8 omar answered 1 after 0.88 s
+19:11:17.399 [rd-6] room 119188: Q8 nour answered 2 after 0.86 s
+19:11:17.700 [rd-11] room 487890: Q8 karim answered 0 after 1.17 s
+19:11:17.797 [rd-16] room 837543: Q8 lea answered 0 after 1.28 s
+19:11:17.852 [rd-14] room 837543: Q8 maya answered 0 after 1.33 s
+19:11:18.283 [rd-4] room 119188: Q8 lea answered 3 after 1.75 s
+19:11:18.425 [rd-3] room 119188: Q8 omar answered 2 after 1.89 s
+19:11:19.323 [rd-10] room 487890: Q8 lea answered 2 after 2.80 s
+19:11:19.463 [rd-12] room 487890: Q8 nour answered 3 after 2.94 s
+19:11:20.177 [rd-5] room 119188: Q8 karim answered 2 after 3.64 s
+19:11:20.196 [rd-8] room 487890: Q8 maya answered 2 after 3.67 s
+19:11:20.433 [rd-17] room 837543: Q8 karim answered 3 after 3.91 s
+19:11:22.023 [room-487890] room 487890: question 8 closed, 5/5 answered
+19:11:22.039 [room-837543] room 837543: question 8 closed, 4/5 answered
+19:11:22.039 [room-119188] room 119188: question 8 closed, 4/5 answered
+19:11:27.030 [room-487890] room 487890: question 9/10 open (5 s)
+19:11:27.046 [room-837543] room 837543: question 9/10 open (5 s)
+19:11:27.046 [room-119188] room 119188: question 9/10 open (5 s)
+19:11:27.384 [rd-14] room 837543: Q9 maya answered 0 after 0.33 s
+19:11:27.562 [rd-17] room 837543: Q9 karim answered 0 after 0.52 s
+19:11:27.887 [rd-10] room 487890: Q9 lea answered 3 after 0.84 s
+19:11:27.945 [rd-16] room 837543: Q9 lea answered 1 after 0.89 s
+19:11:28.320 [rd-8] room 487890: Q9 maya answered 0 after 1.28 s
+19:11:28.521 [rd-18] room 837543: Q9 nour answered 1 after 1.47 s
+19:11:28.527 [rd-9] room 487890: Q9 omar answered 0 after 1.48 s
+19:11:28.868 [rd-4] room 119188: Q9 lea answered 1 after 1.81 s
+19:11:29.017 [rd-12] room 487890: Q9 nour answered 2 after 1.98 s
+19:11:29.156 [rd-6] room 119188: Q9 nour answered 0 after 2.11 s
+19:11:29.896 [rd-3] room 119188: Q9 omar answered 2 after 2.84 s
+19:11:30.283 [rd-11] room 487890: Q9 karim answered 1 after 3.25 s
+19:11:30.395 [rd-2] room 119188: Q9 maya answered 3 after 3.34 s
+19:11:30.583 [rd-5] room 119188: Q9 karim answered 2 after 3.53 s
+19:11:31.220 [rd-15] room 837543: Q9 omar answered 3 after 4.17 s
+19:11:32.532 [room-487890] room 487890: question 9 closed, 5/5 answered
+19:11:32.564 [room-837543] room 837543: question 9 closed, 5/5 answered
+19:11:32.566 [room-119188] room 119188: question 9 closed, 5/5 answered
+19:11:37.537 [room-487890] room 487890: question 10/10 open (5 s)
+19:11:37.571 [room-837543] room 837543: question 10/10 open (5 s)
+19:11:37.574 [room-119188] room 119188: question 10/10 open (5 s)
+19:11:37.897 [rd-15] room 837543: Q10 omar answered 2 after 0.33 s
+19:11:38.407 [rd-10] room 487890: Q10 lea answered 3 after 0.88 s
+19:11:38.458 [rd-2] room 119188: Q10 maya answered 1 after 0.89 s
+19:11:39.121 [rd-9] room 487890: Q10 omar answered 2 after 1.58 s
+19:11:39.476 [rd-14] room 837543: Q10 maya answered 3 after 1.91 s
+19:11:39.650 [rd-8] room 487890: Q10 maya answered 3 after 2.11 s
+19:11:39.987 [rd-17] room 837543: Q10 karim answered 0 after 2.42 s
+19:11:40.132 [rd-16] room 837543: Q10 lea answered 2 after 2.56 s
+19:11:40.320 [rd-3] room 119188: Q10 omar answered 2 after 2.75 s
+19:11:40.756 [rd-6] room 119188: Q10 nour answered 1 after 3.19 s
+19:11:40.843 [rd-12] room 487890: Q10 nour answered 0 after 3.31 s
+19:11:41.102 [rd-5] room 119188: Q10 karim answered 0 after 3.53 s
+19:11:41.675 [rd-11] room 487890: Q10 karim answered 1 after 4.14 s
+19:11:41.701 [rd-4] room 119188: Q10 lea answered 1 after 4.14 s
+19:11:43.041 [room-487890] room 487890: question 10 closed, 5/5 answered
+19:11:43.043 [room-487890] room 487890: quiz over: lea=3697, karim=3512, omar=2808, maya=2642, nour=1441
+19:11:43.083 [room-119188] room 119188: question 10 closed, 5/5 answered
+19:11:43.084 [room-119188] room 119188: quiz over: karim=6213, maya=4048, lea=2405, nour=2333, omar=0
+19:11:43.085 [room-837543] room 837543: question 10 closed, 4/5 answered
+19:11:43.086 [room-837543] room 837543: quiz over: lea=4208, omar=2909, nour=2564, maya=2530, karim=1341
+19:11:43.098 [rd-1] conn#1(127.0.0.1:59726): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:11:43.098 [rd-1] conn#1(127.0.0.1:59726) closed
+19:11:43.100 [rd-2] conn#2(127.0.0.1:59727): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:11:43.100 [rd-2] conn#2(127.0.0.1:59727) closed
+19:11:43.100 [rd-3] conn#3(127.0.0.1:59728): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:11:43.100 [rd-3] conn#3(127.0.0.1:59728) closed
+19:11:43.102 [rd-4] conn#4(127.0.0.1:59729): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:11:43.103 [rd-5] conn#5(127.0.0.1:59730): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:11:43.103 [rd-4] conn#4(127.0.0.1:59729) closed
+19:11:43.104 [rd-6] conn#6(127.0.0.1:59731): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:11:43.104 [rd-5] conn#5(127.0.0.1:59730) closed
+19:11:43.104 [rd-7] conn#7(127.0.0.1:59732): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:11:43.104 [rd-6] conn#6(127.0.0.1:59731) closed
+19:11:43.107 [rd-8] conn#8(127.0.0.1:59733): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:11:43.108 [rd-9] conn#9(127.0.0.1:59734): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:11:43.109 [rd-7] conn#7(127.0.0.1:59732) closed
+19:11:43.109 [rd-10] conn#10(127.0.0.1:59735): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:11:43.111 [rd-8] conn#8(127.0.0.1:59733) closed
+19:11:43.112 [rd-11] conn#11(127.0.0.1:59736): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:11:43.112 [rd-9] conn#9(127.0.0.1:59734) closed
+19:11:43.113 [rd-12] conn#12(127.0.0.1:59737): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:11:43.113 [rd-10] conn#10(127.0.0.1:59735) closed
+19:11:43.114 [rd-13] conn#13(127.0.0.1:59738): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:11:43.115 [rd-11] conn#11(127.0.0.1:59736) closed
+19:11:43.116 [rd-14] conn#14(127.0.0.1:59739): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:11:43.116 [rd-12] conn#12(127.0.0.1:59737) closed
+19:11:43.116 [rd-15] conn#15(127.0.0.1:59740): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:11:43.117 [rd-16] conn#16(127.0.0.1:59741): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:11:43.118 [rd-13] conn#13(127.0.0.1:59738) closed
+19:11:43.120 [rd-17] conn#17(127.0.0.1:59742): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:11:43.120 [rd-18] conn#18(127.0.0.1:59743): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:11:43.120 [rd-14] conn#14(127.0.0.1:59739) closed
+19:11:43.122 [rd-15] conn#15(127.0.0.1:59740) closed
+19:11:43.123 [rd-16] conn#16(127.0.0.1:59741) closed
+19:11:43.126 [rd-17] conn#17(127.0.0.1:59742) closed
+19:11:43.127 [rd-18] conn#18(127.0.0.1:59743) closed
+19:12:42.694 [rd-19] conn#19(127.0.0.1:57866) connected
+19:12:42.696 [rd-19] room 282308 created by conn#19(127.0.0.1:57866) (10 questions)
+19:12:42.697 [rd-20] conn#20(127.0.0.1:57867) connected
+19:12:42.702 [rd-20] room 282308: maya joined from conn#20(127.0.0.1:57867) (players: 1)
+19:12:42.703 [udp] room 282308: maya UDP address 127.0.0.1:55112
+19:12:42.703 [rd-21] conn#21(127.0.0.1:57868) connected
+19:12:42.705 [rd-21] room 282308: omar joined from conn#21(127.0.0.1:57868) (players: 2)
+19:12:42.709 [udp] room 282308: omar UDP address 127.0.0.1:55114
+19:12:42.709 [rd-22] conn#22(127.0.0.1:57869) connected
+19:12:42.711 [rd-22] room 282308: lea joined from conn#22(127.0.0.1:57869) (players: 3)
+19:12:42.713 [rd-23] conn#23(127.0.0.1:57870) connected
+19:12:42.739 [rd-23] room 282308: karim joined from conn#23(127.0.0.1:57870) (players: 4)
+19:12:42.743 [rd-24] conn#24(127.0.0.1:57871) connected
+19:12:42.743 [rd-24] room 282308: nour joined from conn#24(127.0.0.1:57871) (players: 5)
+19:12:42.746 [udp] room 282308: nour UDP address 127.0.0.1:55120
+19:12:42.746 [rd-25] conn#25(127.0.0.1:57872) connected
+19:12:42.749 [rd-25] room 278945 created by conn#25(127.0.0.1:57872) (10 questions)
+19:12:42.749 [udp] room 278945: host UDP address 127.0.0.1:55122
+19:12:42.751 [rd-26] conn#26(127.0.0.1:57873) connected
+19:12:42.771 [rd-26] room 278945: maya joined from conn#26(127.0.0.1:57873) (players: 1)
+19:12:42.773 [udp] room 278945: maya UDP address 127.0.0.1:55125
+19:12:42.773 [rd-27] conn#27(127.0.0.1:57874) connected
+19:12:42.788 [rd-27] room 278945: omar joined from conn#27(127.0.0.1:57874) (players: 2)
+19:12:42.789 [udp] room 278945: omar UDP address 127.0.0.1:55126
+19:12:42.791 [rd-28] conn#28(127.0.0.1:57875) connected
+19:12:42.792 [rd-28] room 278945: lea joined from conn#28(127.0.0.1:57875) (players: 3)
+19:12:42.796 [rd-29] conn#29(127.0.0.1:57876) connected
+19:12:42.796 [rd-29] room 278945: karim joined from conn#29(127.0.0.1:57876) (players: 4)
+19:12:42.798 [udp] room 278945: karim UDP address 127.0.0.1:55130
+19:12:42.798 [rd-30] conn#30(127.0.0.1:57877) connected
+19:12:42.819 [rd-30] room 278945: nour joined from conn#30(127.0.0.1:57877) (players: 5)
+19:12:42.822 [udp] room 278945: nour UDP address 127.0.0.1:55132
+19:12:42.822 [rd-31] conn#31(127.0.0.1:57878) connected
+19:12:42.836 [rd-31] room 843846 created by conn#31(127.0.0.1:57878) (10 questions)
+19:12:42.836 [udp] room 843846: host UDP address 127.0.0.1:55134
+19:12:42.839 [rd-32] conn#32(127.0.0.1:57879) connected
+19:12:42.839 [rd-32] room 843846: maya joined from conn#32(127.0.0.1:57879) (players: 1)
+19:12:42.844 [rd-33] conn#33(127.0.0.1:57880) connected
+19:12:42.850 [rd-33] room 843846: omar joined from conn#33(127.0.0.1:57880) (players: 2)
+19:12:42.855 [rd-34] conn#34(127.0.0.1:57881) connected
+19:12:42.867 [rd-34] room 843846: lea joined from conn#34(127.0.0.1:57881) (players: 3)
+19:12:42.867 [udp] room 843846: lea UDP address 127.0.0.1:55140
+19:12:42.870 [rd-35] conn#35(127.0.0.1:57882) connected
+19:12:42.871 [rd-35] room 843846: karim joined from conn#35(127.0.0.1:57882) (players: 4)
+19:12:42.871 [rd-36] conn#36(127.0.0.1:57883) connected
+19:12:42.876 [rd-36] room 843846: nour joined from conn#36(127.0.0.1:57883) (players: 5)
+19:12:43.404 [rd-19] room 282308: quiz started (players: 5)
+19:12:43.406 [rd-19] room 282308: question 1/10 open (5 s)
+19:12:43.410 [rd-25] room 278945: quiz started (players: 5)
+19:12:43.410 [rd-25] room 278945: question 1/10 open (5 s)
+19:12:43.412 [rd-31] room 843846: quiz started (players: 5)
+19:12:43.415 [rd-31] room 843846: question 1/10 open (5 s)
+19:12:44.199 [rd-35] room 843846: Q1 karim answered 1 after 0.78 s
+19:12:44.303 [udp] room 278945: lea UDP address 127.0.0.1:55128
+19:12:44.395 [rd-28] room 278945: Q1 lea answered 0 after 0.98 s
+19:12:44.640 [rd-22] room 282308: Q1 lea answered 3 after 1.23 s
+19:12:44.701 [udp] room 282308: host UDP address 127.0.0.1:55110
+19:12:44.717 [udp] room 282308: lea UDP address 127.0.0.1:55116
+19:12:44.741 [udp] room 282308: karim UDP address 127.0.0.1:55118
+19:12:44.853 [udp] room 843846: maya UDP address 127.0.0.1:55136
+19:12:44.962 [rd-21] room 282308: Q1 omar answered 1 after 1.55 s
+19:12:45.506 [rd-26] room 278945: Q1 maya answered 3 after 2.09 s
+19:12:45.642 [rd-23] room 282308: Q1 karim answered 3 after 2.23 s
+19:12:45.663 [rd-30] room 278945: Q1 nour answered 2 after 2.25 s
+19:12:46.041 [rd-29] room 278945: Q1 karim answered 1 after 2.62 s
+19:12:46.178 [rd-34] room 843846: Q1 lea answered 3 after 2.77 s
+19:12:46.259 [rd-27] room 278945: Q1 omar answered 2 after 2.84 s
+19:12:46.273 [rd-20] room 282308: Q1 maya answered 0 after 2.86 s
+19:12:46.863 [udp] room 843846: omar UDP address 127.0.0.1:55138
+19:12:46.894 [udp] room 843846: nour UDP address 127.0.0.1:55144
+19:12:47.013 [rd-32] room 843846: Q1 maya answered 3 after 3.61 s
+19:12:47.078 [rd-36] room 843846: Q1 nour answered 2 after 3.67 s
+19:12:47.112 [rd-24] room 282308: Q1 nour answered 0 after 3.70 s
+19:12:47.140 [rd-33] room 843846: Q1 omar answered 3 after 3.73 s
+19:12:48.394 [udp] room 843846: karim UDP address 127.0.0.1:55142
+19:12:48.912 [room-282308] room 282308: question 1 closed, 5/5 answered
+19:12:48.912 [room-278945] room 278945: question 1 closed, 5/5 answered
+19:12:48.915 [room-843846] room 843846: question 1 closed, 5/5 answered
+19:12:53.923 [room-282308] room 282308: question 2/10 open (5 s)
+19:12:53.934 [room-278945] room 278945: question 2/10 open (5 s)
+19:12:53.934 [room-843846] room 843846: question 2/10 open (5 s)
+19:12:54.526 [rd-21] room 282308: omar disconnected (phase OPEN)
+19:12:54.526 [rd-21] conn#21(127.0.0.1:57868) closed
+19:12:54.531 [rd-32] room 843846: Q2 maya answered 1 after 0.61 s
+19:12:54.641 [rd-36] room 843846: Q2 nour answered 2 after 0.72 s
+19:12:54.642 [rd-33] room 843846: omar disconnected (phase OPEN)
+19:12:54.642 [rd-33] conn#33(127.0.0.1:57880) closed
+19:12:54.808 [rd-27] room 278945: omar disconnected (phase OPEN)
+19:12:54.808 [rd-27] conn#27(127.0.0.1:57874) closed
+19:12:55.345 [rd-35] room 843846: Q2 karim answered 3 after 1.42 s
+19:12:55.424 [rd-22] room 282308: Q2 lea answered 1 after 1.50 s
+19:12:55.529 [rd-37] conn#37(127.0.0.1:65440) connected
+19:12:55.544 [rd-37] room 282308: omar resumed on conn#37(127.0.0.1:65440) (phase OPEN)
+19:12:55.656 [rd-38] conn#38(127.0.0.1:65441) connected
+19:12:55.656 [rd-38] room 843846: omar resumed on conn#38(127.0.0.1:65441) (phase OPEN)
+19:12:55.809 [rd-39] conn#39(127.0.0.1:65442) connected
+19:12:55.834 [rd-39] room 278945: omar resumed on conn#39(127.0.0.1:65442) (phase OPEN)
+19:12:55.872 [rd-34] room 843846: Q2 lea answered 3 after 1.94 s
+19:12:56.063 [rd-37] room 282308: Q2 omar answered 1 after 2.14 s
+19:12:56.141 [rd-28] room 278945: Q2 lea answered 3 after 2.22 s
+19:12:56.536 [rd-26] room 278945: Q2 maya answered 0 after 2.61 s
+19:12:56.567 [rd-29] room 278945: Q2 karim answered 3 after 2.64 s
+19:12:56.753 [rd-38] room 843846: Q2 omar answered 2 after 2.83 s
+19:12:57.174 [rd-23] room 282308: Q2 karim answered 0 after 3.25 s
+19:12:57.220 [rd-20] room 282308: Q2 maya answered 0 after 3.30 s
+19:12:58.023 [rd-39] room 278945: Q2 omar answered 2 after 4.09 s
+19:12:59.428 [room-278945] room 278945: question 2 closed, 4/5 answered
+19:12:59.428 [room-282308] room 282308: question 2 closed, 4/5 answered
+19:12:59.444 [room-843846] room 843846: question 2 closed, 5/5 answered
+19:13:04.440 [room-282308] room 282308: question 3/10 open (5 s)
+19:13:04.442 [room-278945] room 278945: question 3/10 open (5 s)
+19:13:04.456 [room-843846] room 843846: question 3/10 open (5 s)
+19:13:04.859 [rd-32] room 843846: Q3 maya answered 3 after 0.41 s
+19:13:05.009 [rd-24] room 282308: Q3 nour answered 3 after 0.56 s
+19:13:05.038 [rd-26] room 278945: Q3 maya answered 3 after 0.59 s
+19:13:05.586 [rd-34] room 843846: Q3 lea answered 0 after 1.12 s
+19:13:06.069 [rd-30] room 278945: Q3 nour answered 2 after 1.62 s
+19:13:06.107 [rd-38] room 843846: Q3 omar answered 2 after 1.66 s
+19:13:06.144 [rd-23] room 282308: Q3 karim answered 3 after 1.70 s
+19:13:06.788 [rd-39] room 278945: Q3 omar answered 1 after 2.34 s
+19:13:06.808 [rd-29] room 278945: Q3 karim answered 2 after 2.36 s
+19:13:07.713 [rd-22] room 282308: Q3 lea answered 2 after 3.26 s
+19:13:08.109 [rd-35] room 843846: Q3 karim answered 3 after 3.66 s
+19:13:09.954 [room-282308] room 282308: question 3 closed, 3/5 answered
+19:13:09.954 [room-278945] room 278945: question 3 closed, 4/5 answered
+19:13:09.970 [room-843846] room 843846: question 3 closed, 4/5 answered
+19:13:14.964 [room-282308] room 282308: question 4/10 open (5 s)
+19:13:14.964 [room-278945] room 278945: question 4/10 open (5 s)
+19:13:14.980 [room-843846] room 843846: question 4/10 open (5 s)
+19:13:15.454 [rd-22] room 282308: Q4 lea answered 2 after 0.50 s
+19:13:15.972 [rd-32] room 843846: Q4 maya answered 0 after 1.00 s
+19:13:16.088 [rd-30] room 278945: Q4 nour answered 3 after 1.12 s
+19:13:16.383 [rd-24] room 282308: Q4 nour answered 2 after 1.42 s
+19:13:16.758 [rd-36] room 843846: Q4 nour answered 3 after 1.78 s
+19:13:17.011 [rd-39] room 278945: Q4 omar answered 1 after 2.05 s
+19:13:17.146 [rd-26] room 278945: Q4 maya answered 2 after 2.19 s
+19:13:17.613 [rd-23] room 282308: Q4 karim answered 2 after 2.66 s
+19:13:17.618 [rd-20] room 282308: Q4 maya answered 0 after 2.66 s
+19:13:17.773 [rd-29] room 278945: Q4 karim answered 1 after 2.81 s
+19:13:18.139 [rd-34] room 843846: Q4 lea answered 1 after 3.17 s
+19:13:18.177 [rd-28] room 278945: Q4 lea answered 3 after 3.22 s
+19:13:18.179 [rd-38] room 843846: Q4 omar answered 2 after 3.20 s
+19:13:18.525 [rd-37] room 282308: Q4 omar answered 1 after 3.56 s
+19:13:18.951 [rd-35] room 843846: Q4 karim answered 3 after 3.98 s
+19:13:20.466 [room-282308] room 282308: question 4 closed, 5/5 answered
+19:13:20.481 [room-843846] room 843846: question 4 closed, 5/5 answered
+19:13:20.481 [room-278945] room 278945: question 4 closed, 5/5 answered
+19:13:25.476 [room-282308] room 282308: question 5/10 open (5 s)
+19:13:25.492 [room-843846] room 843846: question 5/10 open (5 s)
+19:13:25.492 [room-278945] room 278945: question 5/10 open (5 s)
+19:13:26.602 [rd-29] room 278945: Q5 karim answered 3 after 1.11 s
+19:13:26.911 [rd-23] room 282308: Q5 karim answered 2 after 1.44 s
+19:13:27.166 [rd-20] room 282308: Q5 maya answered 0 after 1.69 s
+19:13:27.301 [rd-38] room 843846: Q5 omar answered 3 after 1.81 s
+19:13:27.362 [rd-24] room 282308: Q5 nour answered 0 after 1.89 s
+19:13:27.362 [rd-32] room 843846: Q5 maya answered 2 after 1.88 s
+19:13:27.932 [rd-36] room 843846: Q5 nour answered 1 after 2.44 s
+19:13:27.946 [rd-22] room 282308: Q5 lea answered 3 after 2.47 s
+19:13:28.065 [rd-26] room 278945: Q5 maya answered 2 after 2.58 s
+19:13:28.291 [rd-30] room 278945: Q5 nour answered 2 after 2.80 s
+19:13:29.681 [rd-39] room 278945: Q5 omar answered 3 after 4.19 s
+19:13:29.691 [rd-34] room 843846: Q5 lea answered 0 after 4.20 s
+19:13:30.985 [room-282308] room 282308: question 5 closed, 4/5 answered
+19:13:31.001 [room-843846] room 843846: question 5 closed, 4/5 answered
+19:13:31.001 [room-278945] room 278945: question 5 closed, 4/5 answered
+19:13:35.995 [room-282308] room 282308: question 6/10 open (5 s)
+19:13:36.012 [room-843846] room 843846: question 6/10 open (5 s)
+19:13:36.012 [room-278945] room 278945: question 6/10 open (5 s)
+19:13:36.875 [rd-32] room 843846: Q6 maya answered 2 after 0.88 s
+19:13:37.435 [rd-26] room 278945: Q6 maya answered 1 after 1.44 s
+19:13:37.897 [rd-38] room 843846: Q6 omar answered 2 after 1.89 s
+19:13:38.166 [rd-29] room 278945: Q6 karim answered 0 after 2.16 s
+19:13:38.365 [rd-22] room 282308: Q6 lea answered 3 after 2.38 s
+19:13:38.683 [rd-36] room 843846: Q6 nour answered 3 after 2.67 s
+19:13:38.703 [rd-39] room 278945: Q6 omar answered 0 after 2.70 s
+19:13:38.864 [rd-35] room 843846: Q6 karim answered 0 after 2.86 s
+19:13:39.392 [rd-28] room 278945: Q6 lea answered 1 after 3.39 s
+19:13:39.441 [rd-30] room 278945: Q6 nour answered 3 after 3.44 s
+19:13:39.631 [rd-37] room 282308: Q6 omar answered 1 after 3.64 s
+19:13:39.940 [rd-23] room 282308: Q6 karim answered 3 after 3.95 s
+19:13:39.976 [rd-24] room 282308: Q6 nour answered 3 after 3.99 s
+19:13:41.489 [room-282308] room 282308: question 6 closed, 4/5 answered
+19:13:41.505 [room-843846] room 843846: question 6 closed, 4/5 answered
+19:13:41.505 [room-278945] room 278945: question 6 closed, 5/5 answered
+19:13:46.491 [room-282308] room 282308: question 7/10 open (5 s)
+19:13:46.507 [room-843846] room 843846: question 7/10 open (5 s)
+19:13:46.525 [room-278945] room 278945: question 7/10 open (5 s)
+19:13:46.858 [rd-29] room 278945: Q7 karim answered 3 after 0.34 s
+19:13:47.015 [rd-37] room 282308: Q7 omar answered 0 after 0.53 s
+19:13:47.197 [rd-34] room 843846: Q7 lea answered 2 after 0.69 s
+19:13:47.339 [rd-38] room 843846: Q7 omar answered 2 after 0.83 s
+19:13:48.127 [rd-24] room 282308: Q7 nour answered 3 after 1.64 s
+19:13:48.483 [rd-26] room 278945: Q7 maya answered 1 after 1.97 s
+19:13:49.241 [rd-23] room 282308: Q7 karim answered 0 after 2.75 s
+19:13:49.330 [rd-35] room 843846: Q7 karim answered 1 after 2.83 s
+19:13:49.717 [rd-36] room 843846: Q7 nour answered 1 after 3.22 s
+19:13:50.195 [rd-20] room 282308: Q7 maya answered 2 after 3.70 s
+19:13:50.251 [rd-39] room 278945: Q7 omar answered 1 after 3.73 s
+19:13:52.010 [room-282308] room 282308: question 7 closed, 4/5 answered
+19:13:52.026 [room-843846] room 843846: question 7 closed, 4/5 answered
+19:13:52.042 [room-278945] room 278945: question 7 closed, 3/5 answered
+19:13:57.016 [room-282308] room 282308: question 8/10 open (5 s)
+19:13:57.032 [room-843846] room 843846: question 8/10 open (5 s)
+19:13:57.049 [room-278945] room 278945: question 8/10 open (5 s)
+19:13:57.456 [rd-38] room 843846: Q8 omar answered 0 after 0.42 s
+19:13:57.472 [rd-24] room 282308: Q8 nour answered 2 after 0.45 s
+19:13:57.491 [rd-22] room 282308: Q8 lea answered 1 after 0.47 s
+19:13:58.388 [rd-35] room 843846: Q8 karim answered 3 after 1.36 s
+19:13:59.103 [rd-20] room 282308: Q8 maya answered 3 after 2.08 s
+19:13:59.372 [rd-30] room 278945: Q8 nour answered 3 after 2.33 s
+19:13:59.524 [rd-32] room 843846: Q8 maya answered 1 after 2.48 s
+19:13:59.851 [rd-34] room 843846: Q8 lea answered 1 after 2.81 s
+19:13:59.956 [rd-36] room 843846: Q8 nour answered 3 after 2.92 s
+19:14:00.171 [rd-23] room 282308: Q8 karim answered 3 after 3.16 s
+19:14:00.304 [rd-39] room 278945: Q8 omar answered 2 after 3.25 s
+19:14:00.585 [rd-28] room 278945: Q8 lea answered 1 after 3.53 s
+19:14:02.531 [room-282308] room 282308: question 8 closed, 4/5 answered
+19:14:02.548 [room-843846] room 843846: question 8 closed, 5/5 answered
+19:14:02.563 [room-278945] room 278945: question 8 closed, 3/5 answered
+19:14:07.533 [room-282308] room 282308: question 9/10 open (5 s)
+19:14:07.549 [room-843846] room 843846: question 9/10 open (5 s)
+19:14:07.565 [room-278945] room 278945: question 9/10 open (5 s)
+19:14:07.844 [rd-39] room 278945: Q9 omar answered 2 after 0.28 s
+19:14:08.507 [rd-32] room 843846: Q9 maya answered 3 after 0.95 s
+19:14:08.575 [rd-29] room 278945: Q9 karim answered 2 after 1.00 s
+19:14:08.618 [rd-26] room 278945: Q9 maya answered 3 after 1.05 s
+19:14:08.674 [rd-24] room 282308: Q9 nour answered 3 after 1.14 s
+19:14:09.700 [rd-23] room 282308: Q9 karim answered 1 after 2.16 s
+19:14:09.748 [rd-22] room 282308: Q9 lea answered 3 after 2.22 s
+19:14:09.794 [rd-28] room 278945: Q9 lea answered 1 after 2.23 s
+19:14:09.914 [rd-35] room 843846: Q9 karim answered 2 after 2.36 s
+19:14:10.380 [rd-34] room 843846: Q9 lea answered 3 after 2.83 s
+19:14:10.442 [rd-37] room 282308: Q9 omar answered 1 after 2.91 s
+19:14:10.497 [rd-20] room 282308: Q9 maya answered 3 after 2.95 s
+19:14:10.709 [rd-38] room 843846: Q9 omar answered 0 after 3.16 s
+19:14:11.400 [rd-36] room 843846: Q9 nour answered 2 after 3.84 s
+19:14:13.050 [room-282308] room 282308: question 9 closed, 5/5 answered
+19:14:13.067 [room-843846] room 843846: question 9 closed, 5/5 answered
+19:14:13.083 [room-278945] room 278945: question 9 closed, 4/5 answered
+19:14:18.061 [room-282308] room 282308: question 10/10 open (5 s)
+19:14:18.077 [room-843846] room 843846: question 10/10 open (5 s)
+19:14:18.093 [room-278945] room 278945: question 10/10 open (5 s)
+19:14:18.378 [rd-24] room 282308: Q10 nour answered 1 after 0.31 s
+19:14:18.531 [rd-28] room 278945: Q10 lea answered 2 after 0.44 s
+19:14:18.599 [rd-20] room 282308: Q10 maya answered 0 after 0.53 s
+19:14:18.647 [rd-29] room 278945: Q10 karim answered 1 after 0.55 s
+19:14:18.836 [rd-32] room 843846: Q10 maya answered 1 after 0.75 s
+19:14:19.256 [rd-36] room 843846: Q10 nour answered 1 after 1.17 s
+19:14:19.279 [rd-39] room 278945: Q10 omar answered 0 after 1.19 s
+19:14:19.507 [rd-38] room 843846: Q10 omar answered 0 after 1.42 s
+19:14:19.811 [rd-35] room 843846: Q10 karim answered 1 after 1.74 s
+19:14:19.998 [rd-23] room 282308: Q10 karim answered 1 after 1.94 s
+19:14:21.111 [rd-37] room 282308: Q10 omar answered 1 after 3.05 s
+19:14:21.375 [rd-22] room 282308: Q10 lea answered 1 after 3.31 s
+19:14:21.982 [rd-34] room 843846: Q10 lea answered 1 after 3.91 s
+19:14:22.091 [rd-30] room 278945: Q10 nour answered 1 after 4.00 s
+19:14:23.573 [room-282308] room 282308: question 10 closed, 5/5 answered
+19:14:23.573 [room-282308] room 282308: quiz over: omar=7476, karim=5171, lea=2622, nour=1469, maya=0
+19:14:23.589 [room-843846] room 843846: question 10 closed, 5/5 answered
+19:14:23.589 [room-843846] room 843846: quiz over: lea=4899, maya=3990, nour=2811, karim=2748, omar=1217
+19:14:23.605 [room-278945] room 278945: question 10 closed, 4/5 answered
+19:14:23.607 [room-278945] room 278945: quiz over: karim=3902, lea=3585, maya=2598, omar=2386, nour=2320
+19:14:23.621 [rd-19] conn#19(127.0.0.1:57866): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:14:23.623 [rd-20] conn#20(127.0.0.1:57867): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:14:23.623 [rd-19] conn#19(127.0.0.1:57866) closed
+19:14:23.623 [rd-20] conn#20(127.0.0.1:57867) closed
+19:14:23.628 [rd-37] conn#37(127.0.0.1:65440): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:14:23.628 [rd-37] conn#37(127.0.0.1:65440) closed
+19:14:23.631 [rd-22] conn#22(127.0.0.1:57869): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:14:23.631 [rd-22] conn#22(127.0.0.1:57869) closed
+19:14:23.633 [rd-23] conn#23(127.0.0.1:57870): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:14:23.635 [rd-23] conn#23(127.0.0.1:57870) closed
+19:14:23.637 [rd-24] conn#24(127.0.0.1:57871): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:14:23.637 [rd-24] conn#24(127.0.0.1:57871) closed
+19:14:23.637 [rd-25] conn#25(127.0.0.1:57872): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:14:23.637 [rd-25] conn#25(127.0.0.1:57872) closed
+19:14:23.642 [rd-26] conn#26(127.0.0.1:57873): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:14:23.642 [rd-39] conn#39(127.0.0.1:65442): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:14:23.642 [rd-26] conn#26(127.0.0.1:57873) closed
+19:14:23.642 [rd-39] conn#39(127.0.0.1:65442) closed
+19:14:23.648 [rd-28] conn#28(127.0.0.1:57875): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:14:23.648 [rd-28] conn#28(127.0.0.1:57875) closed
+19:14:23.648 [rd-29] conn#29(127.0.0.1:57876): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:14:23.648 [rd-29] conn#29(127.0.0.1:57876) closed
+19:14:23.653 [rd-30] conn#30(127.0.0.1:57877): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:14:23.655 [rd-30] conn#30(127.0.0.1:57877) closed
+19:14:23.657 [rd-31] conn#31(127.0.0.1:57878): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:14:23.657 [rd-32] conn#32(127.0.0.1:57879): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:14:23.657 [rd-31] conn#31(127.0.0.1:57878) closed
+19:14:23.657 [rd-32] conn#32(127.0.0.1:57879) closed
+19:14:23.661 [rd-38] conn#38(127.0.0.1:65441): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:14:23.661 [rd-38] conn#38(127.0.0.1:65441) closed
+19:14:23.663 [rd-34] conn#34(127.0.0.1:57881): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:14:23.663 [rd-34] conn#34(127.0.0.1:57881) closed
+19:14:23.663 [rd-35] conn#35(127.0.0.1:57882): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:14:23.663 [rd-35] conn#35(127.0.0.1:57882) closed
+19:14:23.668 [rd-36] conn#36(127.0.0.1:57883): socket error: [WinError 10054] An existing connection was forcibly closed by the remote host
+19:14:23.668 [rd-36] conn#36(127.0.0.1:57883) closed
+19:14:24.678 [udp] UDP: heartbeat with unknown token from 127.0.0.1:55114 dropped
+19:14:24.678 [udp] UDP: heartbeat with unknown token from 127.0.0.1:55114 dropped
+19:14:24.710 [udp] UDP: heartbeat with unknown token from 127.0.0.1:55118 dropped
+19:14:24.742 [udp] UDP: heartbeat with unknown token from 127.0.0.1:55125 dropped
+19:14:24.774 [udp] UDP: heartbeat with unknown token from 127.0.0.1:55136 dropped
+19:14:24.774 [udp] UDP: heartbeat with unknown token from 127.0.0.1:55136 dropped
+19:14:46.758 [MainThread] shutting down: closing 0 room(s)
+Server stopped.

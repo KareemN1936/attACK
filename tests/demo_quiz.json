@@ -1,0 +1,8 @@
+{
+  "title": "Simple Arithmetic (demo)",
+  "questions": [
+    {"text": "7 + 5 = ?", "choices": ["10", "12", "13", "14"], "answer": 1, "time_limit": 20},
+    {"text": "15 - 8 = ?", "choices": ["5", "6", "7", "9"], "answer": 2, "time_limit": 20},
+    {"text": "6 x 4 = ?", "choices": ["24", "20", "26", "28"], "answer": 0, "time_limit": 20}
+  ]
+}

@@ -1,0 +1,27 @@
+test_bad_bodies_keep_stream_in_step (tests.test_protocol.FramingTests.test_bad_bodies_keep_stream_in_step) ... ok
+test_byte_by_byte (tests.test_protocol.FramingTests.test_byte_by_byte) ... ok
+test_datagrams (tests.test_protocol.FramingTests.test_datagrams) ... ok
+test_integer_fields_reject_bool_and_strings (tests.test_protocol.FramingTests.test_integer_fields_reject_bool_and_strings) ... ok
+test_length_counts_bytes_not_characters (tests.test_protocol.FramingTests.test_length_counts_bytes_not_characters) ... ok
+test_max_size_body_is_accepted (tests.test_protocol.FramingTests.test_max_size_body_is_accepted) ... ok
+test_split_inside_multibyte_character (tests.test_protocol.FramingTests.test_split_inside_multibyte_character) ... ok
+test_too_large_stops_the_reader (tests.test_protocol.FramingTests.test_too_large_stops_the_reader) ... ok
+test_worked_example_of_table_2_2b (tests.test_protocol.FramingTests.test_worked_example_of_table_2_2b)
+Frames of 57 and 20 bytes received as 3 + 30 + 44 bytes. ... ok
+test_invalid_files_rejected (tests.test_protocol.QuizFileTests.test_invalid_files_rejected) ... ok
+test_real_quiz_files_load (tests.test_protocol.QuizFileTests.test_real_quiz_files_load) ... ok
+test_ties_share_rank (tests.test_protocol.RankingTests.test_ties_share_rank) ... ok
+test_formula (tests.test_protocol.ScoringTests.test_formula) ... ok
+test_monotonic (tests.test_protocol.ScoringTests.test_monotonic) ... ok
+test_after_close_and_before_open_dropped (tests.test_protocol.TickFilterTests.test_after_close_and_before_open_dropped) ... ok
+test_duplicate_dropped (tests.test_protocol.TickFilterTests.test_duplicate_dropped) ... ok
+test_lost_tick_next_one_applies (tests.test_protocol.TickFilterTests.test_lost_tick_next_one_applies) ... ok
+test_malformed (tests.test_protocol.TickFilterTests.test_malformed) ... ok
+test_other_room_dropped_even_with_reset_seq (tests.test_protocol.TickFilterTests.test_other_room_dropped_even_with_reset_seq) ... ok
+test_reordered_dropped (tests.test_protocol.TickFilterTests.test_reordered_dropped) ... ok
+test_resume_keeps_seq (tests.test_protocol.TickFilterTests.test_resume_keeps_seq) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.003s
+
+OK

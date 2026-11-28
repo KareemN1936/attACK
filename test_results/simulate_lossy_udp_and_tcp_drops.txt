@@ -1,0 +1,70 @@
+[  0.02 s] room 1 created by host1: PIN 282308
+[  0.06 s] room 1: 5 players joined (maya, omar, lea, karim, nour)
+[  0.08 s] room 2 created by host2: PIN 278945
+[  0.14 s] room 2: 5 players joined (maya, omar, lea, karim, nour)
+[  0.16 s] room 3 created by host3: PIN 843846
+[  0.20 s] room 3: 5 players joined (maya, omar, lea, karim, nour)
+[  0.73 s] room 1 (PIN 282308): quiz started, 10 questions
+[  0.73 s] room 2 (PIN 278945): quiz started, 10 questions
+[  0.73 s] room 3 (PIN 843846): quiz started, 10 questions
+[  6.25 s] room 843846: after Q1 leader is karim with 1422
+[  6.25 s] room 282308: after Q1 leader is omar with 1345
+[  6.25 s] room 278945: after Q1 leader is karim with 1238
+[ 11.84 s] omar@room1 drops its TCP connection during question 2
+[ 11.97 s] omar@room3 drops its TCP connection during question 2
+[ 12.12 s] omar@room2 drops its TCP connection during question 2
+[ 12.88 s] omar@room1 resumed in phase OPEN
+[ 12.98 s] omar@room3 resumed in phase OPEN
+[ 13.16 s] omar@room2 resumed in phase OPEN
+[ 16.77 s] room 278945: after Q2 leader is karim with 1238
+[ 16.77 s] room 843846: after Q2 leader is nour with 1428
+[ 16.77 s] room 282308: after Q2 leader is omar with 1345
+[ 27.30 s] room 282308: after Q3 leader is omar with 1345
+[ 27.30 s] room 278945: after Q3 leader is karim with 1238
+[ 27.30 s] room 843846: after Q3 leader is nour with 1428
+[ 37.81 s] room 278945: after Q4 leader is karim with 2457
+[ 37.81 s] room 843846: after Q4 leader is lea with 2571
+[ 37.81 s] room 282308: after Q4 leader is omar with 2489
+[ 48.33 s] room 282308: after Q5 leader is omar with 2489
+[ 48.33 s] room 278945: after Q5 leader is karim with 2457
+[ 48.33 s] room 843846: after Q5 leader is lea with 2571
+[ 58.84 s] room 278945: after Q6 leader is maya with 2598
+[ 58.84 s] room 843846: after Q6 leader is lea with 2571
+[ 58.84 s] room 282308: after Q6 leader is omar with 3625
+[ 69.34 s] room 282308: after Q7 leader is omar with 5072
+[ 69.36 s] room 278945: after Q7 leader is maya with 2598
+[ 69.36 s] room 843846: after Q7 leader is lea with 2571
+[ 79.88 s] room 843846: after Q8 leader is lea with 3790
+[ 79.88 s] room 282308: after Q8 leader is omar with 5072
+[ 79.89 s] room 278945: after Q8 leader is maya with 2598
+[ 90.41 s] room 278945: after Q9 leader is lea with 3585
+[ 90.41 s] room 843846: after Q9 leader is lea with 3790
+[ 90.41 s] room 282308: after Q9 leader is omar with 6281
+[100.92 s] room 843846: QUIZ_END
+[100.92 s] room 282308: QUIZ_END
+[100.94 s] room 278945: QUIZ_END
+
+Room 1  PIN 282308  final ranking
+    1. omar       7476  connected
+    2. karim      5171  connected
+    3. lea        2622  connected
+    4. nour       1469  connected
+    5. maya          0  connected
+
+Room 2  PIN 278945  final ranking
+    1. karim      3902  connected
+    2. lea        3585  connected
+    3. maya       2598  connected
+    4. omar       2386  connected
+    5. nour       2320  connected
+
+Room 3  PIN 843846  final ranking
+    1. lea        4899  connected
+    2. maya       3990  connected
+    3. nour       2811  connected
+    4. karim      2748  connected
+    5. omar       1217  connected
+
+TIMER_TICK datagrams at the clients: {'accepted': 549, 'duplicate_or_old': 174, 'wrong_question': 43, 'wrong_room': 1, 'malformed': 0}
+3 rooms x 5 players, 10 questions each, finished in 100.9 s
+ALL CHECKS PASSED
